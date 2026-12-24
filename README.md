@@ -1,5 +1,7 @@
 # Ultimate VIP System for Counter-Strike 1.6
 
+**English** | [Български](README.bg.md)
+
 **Ultimate VIP System** is a professional, production-ready AMXX VIP plugin designed for serious Counter-Strike 1.6 servers.  
 The system offers full control via an INI configuration file – no recompiling, no hardcoded values.
 
